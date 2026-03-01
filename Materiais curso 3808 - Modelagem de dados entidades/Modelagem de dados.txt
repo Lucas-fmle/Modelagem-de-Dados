@@ -1,0 +1,316 @@
+Modelagem de dados: identificando entidades, atributos, relacionamentos
+
+Para saber mais: importância do alinhamento entre times
+ Próxima Atividade
+
+Desenvolver um projeto de banco de dados utilizando modelagem de dados é uma tarefa complexa que requer uma compreensão clara dos requisitos do sistema, dos processos de negócio e das necessidades dos usuários finais. O alinhamento de toda a equipe durante este processo é crucial, pois cada membro pode ter perspectivas únicas e contribuições essenciais para o sucesso do projeto. Aqui estão os principais motivos pelos quais é importante manter todos os membros do time alinhados ao desenvolver um projeto de banco de dados:
+
+1 - Compreensão compartilhada dos requisitos
+
+Um projeto de banco de dados bem-sucedido começa com um entendimento claro dos requisitos do negócio. O alinhamento entre os membros da equipe garante que todos entendam os objetivos do projeto, os dados que precisam ser capturados e como esses dados serão usados. Isso ajuda a evitar mal-entendidos e a garantir que o banco de dados atenda às necessidades do negócio de forma eficaz.
+
+2 - Consistência no design
+
+Quando todos na equipe estão alinhados, o design do banco de dados tende a ser mais consistente. Isso inclui a nomenclatura padronizada de tabelas e campos, a aplicação consistente de normas de normalização e a implementação uniforme de regras de negócio. A consistência facilita a manutenção, o desenvolvimento e a escalabilidade futura do banco de dados.
+
+3 - Eficiência na implementação
+
+O alinhamento da equipe reduz a duplicação de esforços e aumenta a eficiência. Com todos os membros da equipe trabalhando com o mesmo conjunto de expectativas e diretrizes, menos tempo é desperdiçado corrigindo erros ou redefinindo aspectos do projeto. Isso não apenas acelera o desenvolvimento, mas também ajuda a manter o projeto dentro do cronograma e do orçamento.
+
+4 - Decisões mais informadas
+
+Em um ambiente colaborativo, as decisões sobre o design e a implementação do banco de dados são geralmente mais informadas e bem pensadas. A diversidade de conhecimentos e experiências na equipe pode levar a soluções mais inovadoras e eficazes, reduzindo a probabilidade de problemas futuros.
+
+5 - Facilidade de manutenção
+
+Um banco de dados que é desenvolvido com a contribuição de toda a equipe tende a ser mais fácil de manter. Isso ocorre porque as decisões tomadas durante a fase de design são mais prováveis de considerar todos os aspectos do uso do banco de dados, incluindo a manutenção rotineira, a atualização de dados e a escalabilidade.
+
+6 - Melhor adoção pelo usuário final
+
+Quando o desenvolvimento do banco de dados é alinhado com as necessidades dos usuários finais (que podem ser representadas pela equipe), a adoção pelo usuário tende a ser mais alta. Um sistema que atende bem às necessidades dos usuários finais é mais provável de ser aceito e utilizado efetivamente.
+
+7 - Redução de erros e riscos
+
+Alinhamento e comunicação eficazes ajudam a identificar e resolver problemas potenciais mais cedo no processo de desenvolvimento. Isso minimiza o risco de erros significativos que poderiam ser caros e demorados para corrigir após o banco de dados estar em produção.
+
+Manter todos os membros da equipe alinhados durante o desenvolvimento de um projeto de banco de dados é essencial para garantir que o resultado final seja robusto, eficiente e eficaz. A colaboração e o compromisso com objetivos comuns permitem não apenas um desenvolvimento mais suave, mas também um produto final que realmente suporta as operações e estratégias de negócio da organização.
+
+Transcrição
+Agora que já realizamos os alinhamentos iniciais, é o momento de dar continuidade na construção do projeto e conhecer conceitos que estão presentes nesta primeira etapa de construção do modelo conceitual.
+
+Fluxograma do processo de modelagem
+Por que é tão importante entender os conceitos que serão utilizados? A modelagem de dados é formada por diversas etapas e precisamos entender e construir cada uma dessas etapas da melhor forma possível.
+
+É bem semelhante à construção de uma casa. Não começamos a construção de uma casa pelo telhado, começamos pela base, que é o alicerce da casa. Similarmente, na modelagem de dados, precisamos entender os conceitos para construir uma boa base.
+
+Minimundo
+O minimundo é uma porção do mundo real, ou seja, uma parte do nosso todo.
+
+Suponha que vamos construir um projeto para uma empresa bancária, como um banco. Normalmente, em um banco físico, existem clientes, gerência e parte de atendimento. Mas, muitas vezes, também podemos ter uma lanchonete dentro de um banco. A lanchonete não é relevante para a modelagem.
+
+Por isso, devemos construir um minimundo apenas com o que é importante para o nosso projeto.
+
+E como criamos esse minimundo? De onde buscamos e extraímos as informações? E aí que entra um segundo conceito dentro do fluxograma do processo de modelagem, que é o levantamento de requisitos.
+
+Levantamento de requisitos
+No levantamento de requisitos, iremos reunir pontos importantes que precisam estar presentes no projeto.
+
+É um dos momentos mais importantes quando vamos desenvolver um projeto, porque é quando teremos o contato com a clientela para entender suas necessidades. Por exemplo, uma entrevista com gerência, stakeholders (pessoas interessadas no projeto), pessoas colaboradoras e pessoas que vão usar o sistema para entender exatamente quais as necessidades do dia a dia.
+
+Por meio do levantamento de requisitos, vamos conhecer o todo do nosso projeto para continuar o desenvolvimento do minimundo.
+
+Modelo conceitual
+Depois que fazemos o levantamento de requisitos, vamos para o primeiro modelo, que é justamente o modelo conceitual.
+
+No modelo conceitual, vamos desenvolver o nosso primeiro diagrama. Também é a etapa onde conheceremos o projeto e as regras de negócio, ou seja, começaremos a descrever quais são os dados que queremos armazenar.
+
+Feito isso, poderemos criar nosso primeiro diagrama, um fluxo de dados que representa o relacionamento e a organização dessas informações dentro do banco de dados, da planilha ou de outra ferramenta que vai armazenar esses dados.
+
+Próximos
+Agora que exploramos o conceito de minimundo, levantamento de requisitos e modelo conceitual, também precisamos entender como construir todos esses modelos.
+
+Devemos desenhar esse fluxograma à mão ou existe uma ferramenta que vai facilitar o processo? Descobriremos a resposta a seguir.
+
+Para saber mais: minimundo, levantamento de requisitos e modelo conceitual
+ Próxima Atividade
+
+Ao desenvolver sistemas de banco de dados, é fundamental entender como as informações serão organizadas e manipuladas. Três conceitos-chave neste processo são o Minimundo, o Levantamento de Requisitos e o Modelo Conceitual. Vamos explorar cada um deles de maneira simplificada para facilitar a compreensão de como eles contribuem para a modelagem de dados.
+
+Minimundo
+O conceito de Minimundo refere-se a uma parte específica do mundo real que é relevante para o sistema que está sendo desenvolvido. Imagine que você está construindo um sistema para uma biblioteca; o minimundo incluiria coisas como livros, empréstimos, leitores e funcionários, mas não incluiria elementos irrelevantes como o café vendido na cafeteria ao lado. O minimundo ajuda a definir claramente o escopo do que será incluído no sistema de banco de dados.
+
+Levantamento de Requisitos
+O Levantamento de Requisitos é o processo de coletar informações sobre o que os usuários precisam e esperam do sistema. No contexto da biblioteca, isso poderia envolver entender como os leitores gostariam de pesquisar livros, quais informações sobre os livros são importantes (como título, autor, gênero), e como os funcionários gerenciam os empréstimos. Esse processo é crucial porque define as funcionalidades que o sistema precisa suportar e influencia diretamente como o banco de dados será projetado.
+
+Modelo Conceitual
+Após definir o minimundo e coletar os requisitos, o próximo passo é criar um Modelo Conceitual. Este modelo é uma representação visual de alta abstração de como os dados no sistema são organizados. Ele usa elementos como entidades (objetos do mundo real como 'Livro' ou 'Leitor'), atributos (propriedades das entidades como 'Título do Livro' ou 'Nome do Leitor') e relacionamentos (como 'empresta' entre 'Leitor' e 'Livro'). O modelo conceitual é geralmente criado usando um Diagrama Entidade-Relacionamento (DER), que ajuda a visualizar como os diferentes elementos estão interconectados.
+
+Conclusão
+Esses três componentes — Minimundo, Levantamento de Requisitos e Modelo Conceitual — são fundamentais na modelagem de dados porque juntos eles garantem que o sistema de banco de dados será bem projetado, funcional e capaz de atender às necessidades dos usuários. Ao começar com uma compreensão clara do minimundo, passando por uma coleta meticulosa de requisitos, até a criação de um modelo conceitual eficaz, os desenvolvedores podem construir bases de dados robustas e eficientes que apoiam os processos e operações críticas de negócios.
+
+
+Transcrição
+Conhecemos os conceitos principais da primeira etapa da modelagem de dados, que são: minimundo, levantamento de requisitos e modelo conceitual. Dentro do modelo conceitual, realizamos a construção do primeiro diagrama.
+
+Existe uma diversidade de opções para desenhar o diagrama. Poderíamos fazer à mão, porém, pode ser um processo trabalhoso. Contudo, também há uma diversidade de ferramentas disponíveis, desde ferramentas de desenho livre (como PowerPoint, Miro e Google Sheets) até ferramentas específicas que são disponibilizadas para o processo da modelagem de dados.
+
+Durante nossos estudos, vamos utilizar o Visual Paradigm (VP), uma ferramenta online que possui uma licença gratuita. Isso é justamente um dos vários motivos que nos levou a escolher essa ferramenta. Além disso, é de fácil utilização.
+
+Conhecendo a ferramenta
+Vamos acessar o navegador Google Chrome para buscar por essa ferramenta, a Visual Paradigm. Basta procurar seu nome e clicar no primeiro resultado do Google para acessar a página inicial do Visual Paradigm.
+
+Como queremos criar um diagrama digital, vamos clicar na opção "VP Online" no menu superior. Com isso, podemos acessar a ferramenta online do Visual Paradigm.
+
+Ainda no menu superior, podemos escolher entre dois botões: para se inscrever e para iniciar sessão, se já tivermos conta na ferramenta.
+
+Navegando pela página temos um terceiro botão para começar a ferramenta utilizar gratuitamente. Com essa terceira opção, podemos desenhar um diagrama sem precisar criar uma conta. Com isso, conseguimos desenhar o diagrama e baixar o arquivo. Porém, ele não fica salvo dentro da ferramenta.
+
+Por isso, indicamos que você se inscreva na ferramenta. É bem simples, você pode usar até uma conta Google para isso.
+
+Vamos clicar no botão "Iniciar Sessão", porque já temos uma conta no Visual Paradigm através do Google. Depois desse vídeo, vamos deixar uma atividade com a explicação do passo a passo da criação da conta.
+
+Você pode tanto fornecer e-mail e senha nos campos correspondentes de "Email Address" e "Password" ou iniciar sessão através de uma conta Google, Microsoft ou SSO. Assim, podemos utilizar os e-mails que já temos nessas plataformas.
+
+No nosso caso, vamos clicar em "Google" e selecionar um e-mail para logar na plataforma.
+
+Feito isso, podemos escolher qual diagrama queremos representar dentre as diversas opções oferecidas pelo Visual Paradigm.
+
+No menu superior, vamos clicar no botão "Create New" (Criar Novo) e buscar especificamente por "Entity" (entidade) na caixa de pesquisa. Dentre as duas opções de diagrama retornadas, vamos escolher a "Chen Entity Relationship Diagram", que é o diagrama de relacionamento de entidades com a notação Chen.
+
+Com isso, somos redirecionados para a página de edição. No menu lateral esquerdo, temos opções para inserir caixas de texto, formatos geométricos, imagens, setas ou linhas, tabelas e demais.
+
+Vamos clicar na opção "More Tools" (Mais ferramentas) para abrir um painel na lateral esquerda, onde encontraremos uma diversidade de desenhos, que são as representações que utilizaremos para construir o modelo conceitual.
+
+Basicamente, vamos representar três objetos em nosso modelo conceitual:
+
+Entidade (Entity): representada por um retângulo;
+Atributo (Attribute): representado por um círculo oval;
+Relacionamento (Relationship): representada por um losango.
+As entidades são os objetos principais representadas no projeto. Cada entidade possui diversos atributos, os quais descrevem a entidade.
+
+Vamos usar como exemplo a clientela da FlexEmpresta. É preciso representar o nome, endereço e telefone de cada cliente. Todas essas informações são chamadas de atributos da entidade Cliente.
+
+Além disso, ligamos a entidade a seus atributos através de linhas.
+
+Porém, podemos ter diversas entidades e, muitas vezes, essas entidades se relacionam entre si. Por isso, existe o terceiro objeto em forma de diamante que representa os relacionamentos.
+
+Próximos passos
+Agora que já conhecemos a ferramenta que vamos utilizar, começaremos a identificar quais são nossas entidades e nossos atributos, além de como eles se relacionam.
+
+Para saber mais: ferramentas de modelagem de dados
+ Próxima Atividade
+
+Quando começamos a aprender sobre bancos de dados e como organizar informações, uma das primeiras coisas que descobrimos é a importância de criar um bom modelo de dados. Mas o que isso significa? Imagine que você está construindo uma casa. Antes de começar a construção, você precisa de um plano arquitetônico que mostre onde cada quarto vai estar, onde as portas e janelas serão colocadas, etc. Na modelagem de dados, fazemos algo parecido, só que em vez de casas, estamos planejando como organizar os dados em sistemas de informação.
+
+Por que usar ferramentas de modelagem de dados?
+Criar modelos de dados à mão, especialmente para sistemas complexos, pode ser muito complicado e propenso a erros. É aí que entram as ferramentas de modelagem de dados. Elas nos ajudam a desenhar os modelos de forma mais eficiente, garantindo que todas as peças se encaixem corretamente. Além disso, muitas dessas ferramentas têm funcionalidades que automaticamente verificam se o modelo está seguindo as melhores práticas e regras de negócio.
+
+Agora, vamos explorar algumas das ferramentas mais populares para modelagem de dados:
+
+ERwin
+ERwin é uma das ferramentas mais antigas e confiáveis para modelagem de dados. Ela permite que você crie modelos conceituais, lógicos e físicos, oferecendo uma visão completa de como os dados estão organizados. Uma das grandes vantagens do ERwin é a sua capacidade de gerar automaticamente esquemas de banco de dados a partir dos modelos, o que pode economizar muito tempo.
+
+Microsoft Visio
+O Microsoft Visio é uma ferramenta versátil que pode ser usada para várias finalidades, incluindo modelagem de dados. Ele oferece uma ampla variedade de templates e formas que facilitam a criação de diagramas de entidade-relacionamento (ER), que são fundamentais na modelagem conceitual de dados. O Visio é particularmente útil para quem já está familiarizado com outros produtos da Microsoft, pois sua interface é bastante semelhante.
+
+Lucidchart
+Lucidchart é uma ferramenta de modelagem de dados baseada na nuvem, o que significa que você pode acessá-la de qualquer lugar e colaborar com sua equipe em tempo real. Ela oferece uma interface intuitiva e fácil de usar, tornando-a uma ótima opção para iniciantes. Além disso, o Lucidchart suporta uma ampla gama de diagramas, incluindo ER, fluxogramas e UML, e permite a integração com outras ferramentas como Google Drive e Slack.
+
+Como escolher a ferramenta certa?
+A escolha da ferramenta certa depende de vários fatores, como o tamanho e a complexidade do seu projeto, se você precisa de colaboração em equipe, seu orçamento e preferências pessoais. Se você está apenas começando, pode ser uma boa ideia experimentar algumas ferramentas gratuitas ou versões de avaliação para ver qual delas se adapta melhor às suas necessidades.
+
+Conclusão
+Modelar dados é uma etapa crucial no desenvolvimento de sistemas de informação, e usar a ferramenta certa pode fazer toda a diferença. ERwin, Microsoft Visio e Lucidchart são apenas algumas das opções disponíveis, cada uma com suas próprias forças e fraquezas. Ao escolher uma ferramenta de modelagem de dados, considere o que é mais importante para o seu projeto e não tenha medo de experimentar. Com a prática, você se tornará cada vez mais eficiente na criação de modelos de dados que ajudarão a construir sistemas robustos e eficazes.
+
+Temos diversos conceitos, que juntos desenvolvem a primeira etapa da modelagem de dados, e eles são:
+
+Minimundo: Define o escopo do projeto, focando nas partes do mundo real que são relevantes para o sistema, garantindo que a equipe entenda exatamente o que deve ser modelado.
+Levantamento de Requisitos: Assegura que todas as necessidades dos usuários e processos de negócio sejam claramente compreendidos e documentados, evitando desalinhamentos e retrabalho futuro.
+Modelo Conceitual: Transforma os requisitos em uma representação visual que serve como referência para a construção do banco de dados, facilitando a comunicação entre desenvolvedores técnicos e stakeholders não técnicos.
+Escolha da Ferramenta de Modelagem: A seleção de uma ferramenta adequada é crucial para a construção eficiente do modelo, pois influencia diretamente a produtividade da equipe e a qualidade do modelo final.
+
+Até o momento, exploramos diversos conceitos muito importantes na primeira etapa da modelagem de dados, como o mini-mundo, o levantamento de requisitos e o próprio modelo conceitual.
+
+No entanto, não paramos por aqui! Existem outros conceitos também muito importantes na construção e na aplicação da modelagem de dados. Vamos conhecê-los agora.
+
+Modelo Entidade Relacionamento (MER)
+O levantamento de requisitos é dos conceitos que aprendemos. Nessa etapa, realizamos uma entrevista com as pessoas interessadas no nosso projeto (stakeholders) e, durante essa conversa, elas responderam diversas perguntas que nos orientarão durante a construção do nosso projeto. Isso é feito para entendermos as necessidades do projeto e todos os dados que serão armazenados. A partir dessas respostas, começamos a construir o nosso projeto.
+
+Nesse momento, entra um novo conceito muito importante: o Modelo Entidade Relacionamento, ou MER.
+
+O MER é utilizado para descrever os objetos do mundo real, ou seja, as entidades que vamos representar no nosso diagrama. Vamos descrever tanto as entidades quanto as suas características (atributos) e também como elas se relacionam (seus relacionamentos). Por meio do MER, conseguiremos entender todo esse fluxo de relacionamento e também de detalhes dos dados.
+
+Quando temos essa descrição, vamos para o nosso Diagrama Entidade Relacionamento, onde saímos da descrição e passamos a representar esse fluxo de forma visual, contendo todas as nossas entidades, com seus atributos e relacionamentos.
+
+Abstração
+Agora, vamos avaliar o que nos foi repassado pelas pessoas gestoras da FlexEmpresta durante o levantamento de requisitos.
+
+Foram feitas diversas perguntas nessa etapa, e todas elas são importantes para o projeto, mas nem todas elas serão necessárias para a construção do nosso diagrama. As entrevistas completas estão disponíveis para consulta nos materiais do curso.
+
+Vamos seguir para a pergunta-chave, de número três, pois ela nos fornece as respostas necessárias para identificar as nossas entidades e seus atributos relacionamentos:
+
+3. Quais são os dados que devem ser armazenados?
+
+Possuímos dados pessoais dos clientes como nome, CPF, telefones, endereço, data de nascimento e e-mail. Além disso, temos dados bancários como tipo de conta, saldo, número da conta e data de abertura.
+
+Neste momento, é muito importante aplicar outro novo conceito: a abstração. Esse conceito trata de isolar os pontos importantes para o nosso projeto.
+
+Por exemplo: precisamos abstrair as informações pessoais dos nossos clientes. Sabemos que um cliente pode ser pessoa física ou jurídica, então, vamos imaginar uma pessoa física. Além dessas, ela teria também informações como cor de cabelo, hobbies, cor dos olhos, etc. Mas essas informações específicas não são necessárias para a FlexEmpresta.
+
+Ou seja, precisamos aplicar a abstração para buscar apenas o que é necessário para o projeto em que estamos trabalhando.
+
+Próximos passos
+Agora que já entendemos mais sobre MER e a importância da abstração, como também já temos acesso às respostas do nosso levantamento de requisitos, vamos começar a identificar o nosso objeto principal, a nossa entidade, e começar a representá-la no nosso diagrama.
+
+
+Para saber mais: técnicas de levantamento de requisitos
+ Próxima Atividade
+
+Quando você começa a trabalhar em um novo projeto, seja ele um aplicativo, um site ou qualquer outro tipo de sistema, uma das primeiras e mais importantes etapas é entender o que exatamente você precisa construir. Isso é conhecido como levantamento de requisitos. Imagine que você está planejando construir uma casa. Antes de começar, você precisa saber quantos quartos ela terá, se haverá um jardim, quantos andares, entre outros detalhes. No mundo do desenvolvimento de software, esse processo é semelhante e extremamente crucial para o sucesso do projeto.
+
+Entrevistas
+Uma das técnicas mais diretas para coletar requisitos é através de entrevistas. Aqui, você conversa diretamente com as pessoas que vão usar o sistema (os usuários finais) ou com quem tem uma visão do que o sistema deve fazer (como os stakeholders, que podem ser gerentes, investidores, ou clientes). O objetivo é fazer perguntas que te ajudem a entender o que eles precisam que o sistema faça.
+
+Como fazer:
+Prepare-se: Antes da entrevista, faça sua lição de casa. Pesquise sobre o projeto e quem você vai entrevistar.
+Perguntas abertas: Use perguntas que incentivem a pessoa a falar mais, como "O que você espera que o sistema faça?".
+Escute ativamente: Mostre que você está interessado no que a pessoa está dizendo. Isso pode encorajá-la a compartilhar mais informações.
+Questionários
+Questionários são úteis quando você precisa coletar informações de muitas pessoas. Eles podem ser distribuídos fisicamente ou online e permitem coletar dados de forma estruturada e em grande escala.
+
+Como fazer:
+Questões claras e concisas: As perguntas devem ser fáceis de entender e responder.
+Tipos de perguntas: Use uma mistura de perguntas fechadas (sim/não, escolha múltipla) e abertas para coletar uma variedade de dados.
+Pilote seu questionário: Teste-o com um pequeno grupo antes de enviar para todos. Isso ajuda a identificar e corrigir problemas.
+Observação Direta
+Observar as pessoas enquanto elas realizam suas tarefas diárias pode te dar insights valiosos sobre o que elas realmente precisam. Isso pode ser especialmente útil para identificar requisitos que as pessoas podem não perceber ou esquecer de mencionar em entrevistas ou questionários.
+
+Como fazer:
+Seja discreto: Você quer observar o comportamento natural das pessoas, então tente não interferir.
+Tome notas: Anote tudo o que achar relevante, mesmo que pareça pequeno ou insignificante no momento.
+Procure padrões: Depois da observação, analise suas notas procurando padrões ou problemas recorrentes.
+Motivação
+O levantamento de requisitos é a fundação de qualquer projeto de desenvolvimento. Fazer isso corretamente significa economizar tempo, dinheiro e esforço mais tarde, evitando mal-entendidos e retrabalho. Além disso, entender claramente o que os usuários finais precisam garante que o produto final seja útil e bem recebido.
+
+Conclusão
+Levantar requisitos é uma arte tanto quanto uma ciência. Usar uma combinação de entrevistas, questionários e observação direta pode te dar uma visão completa do que é necessário para o seu projeto. Lembre-se, a chave para um levantamento de requisitos bem-sucedido é a comunicação clara e eficaz. Quanto melhor você entender o que precisa ser construído, mais suave será o processo de desenvolvimento.
+
+Para saber mais: MER e DER
+ Próxima Atividade
+
+Na modelagem de dados, dois conceitos fundamentais que frequentemente aparecem são o Modelo Entidade-Relacionamento (MER) e o Diagrama Entidade-Relacionamento (DER). Esses conceitos são vitais para planejar e visualizar como os dados serão organizados e interagirão em um sistema de banco de dados. Vamos explorá-los de forma simplificada.
+
+Modelo Entidade-Relacionamento (MER)
+O Modelo Entidade-Relacionamento (MER) é uma abordagem teórica usada para descrever e especificar a estrutura de dados de um sistema de banco de dados. O MER ajuda a identificar os dados que devem ser armazenados no banco de dados e a definir as relações entre esses grupos de dados. No MER, os dados são organizados em entidades, atributos e relacionamentos:
+
+Entidades: São objetos ou conceitos do mundo real que possuem dados que precisam ser armazenados. Exemplos de entidades podem ser 'Cliente', 'Pedido', ou 'Produto'.
+Atributos: São as propriedades ou características de uma entidade. Por exemplo, a entidade 'Cliente' pode ter atributos como 'Nome do Cliente', 'Endereço' e 'Telefone'.
+Relacionamentos: Descrevem como as entidades estão conectadas entre si e interagem. Por exemplo, um relacionamento entre 'Cliente' e 'Pedido' pode ser descrito como um cliente que 'realiza' um pedido.
+Diagrama Entidade-Relacionamento (DER)
+O Diagrama Entidade-Relacionamento (DER) é a representação gráfica do MER. O DER utiliza um conjunto de símbolos gráficos como retângulos, losangos e linhas para representar entidades, relacionamentos e atributos, respectivamente. O objetivo do DER é fornecer uma visualização clara e compreensível da estrutura do banco de dados, facilitando a compreensão das relações entre os dados, mesmo para aqueles sem conhecimento técnico profundo.
+
+Por exemplo, num DER:
+
+Retângulos representam as entidades.
+Losangos representam os relacionamentos.
+Oval representa os atributos.
+Linhas conectam entidades com seus atributos e relacionamentos.
+Importância do MER e do DER
+Comunicação e Planejamento: MER e DER são ferramentas essenciais para comunicar a estrutura de dados proposta entre os desenvolvedores e stakeholders do projeto, incluindo analistas de sistemas, gerentes de projeto e clientes. Eles facilitam a discussão e o planejamento antes da implementação do banco de dados.
+Organização e Design: Ajudam na organização dos dados de forma lógica, garantindo que todas as informações necessárias sejam capturadas e corretamente interligadas.
+Prevenção de Erros: Usar MER e DER na fase de design pode ajudar a identificar e corrigir potenciais erros de modelagem, como redundâncias de dados ou relações mal definidas, antes que o banco de dados seja fisicamente implementado.
+Em resumo, o Modelo Entidade-Relacionamento e o Diagrama Entidade-Relacionamento são fundamentais na modelagem de dados, ajudando a estruturar, planejar e visualizar a organização de dados em sistemas de banco de dados de maneira eficiente e eficaz.
+
+Quais são as nossas entidades?
+As entidades podem ser identificadas como qualquer coisa do mundo real, seja abstrata ou concreta. Por exemplo, uma pessoa e um prédio são entidades assim como uma viagem ou uma venda o são. Neste caso, vamos definir como entidade qualquer objeto sobre o qual queiramos armazenar informações.
+
+Com as respostas sobre os dados que devem ser armazenados, vamos tentar descobrir quais são as nossas entidades.
+
+Possuímos dados pessoais dos clientes como nome, CPF, telefones, endereço, data de nascimento e e-mail. Além disso, temos dados bancários como tipo de conta, saldo, número da conta e data de abertura.
+
+Sabemos que clientes é uma entidade, porque precisamos armazenar dados sobre os clientes. Vamos destacá-la em nossas anotações.
+
+Além de clientes, temos dados bancários como entidade, pois também precisamos armazenar dados bancários de diferentes tipos dos nossos clientes.
+
+Esse é um exemplo prático de objeto abstrato e concreto: cliente é algo concreto, enquanto dados bancários é algo abstrato.
+
+Em outra pergunta do nosso levantamento de requisitos, coletamos mais informações sobre dados a serem armazenados:
+
+Armazenamos também informações do score de crédito, como justificativa, pontuação, data da consulta e fonte.
+
+Então, score de crédito é uma entidade, pois precisamos armazenar informações sobre ele. Vamos destacá-la também.
+
+Temos mais informações:
+
+Além disso, armazenamos informações dos empréstimos efetuados, como valor do empréstimo, status, tipo do empréstimo, data de início, nome do cliente e prazo. Também armazenamos informações dos pagamentos, como data do pagamento da parcela, valor pago e status da parcela.
+
+Os empréstimos também são uma entidade, já que vamos armazenar informações sobre ele, assim como pagamentos.
+
+Por fim:
+
+Também armazenamos os dados pessoais dos nossos colaboradores, tais como nome, CPF, telefone, salário, cargo e e-mail. Assim como dos departamentos existentes, como o número do departamento, nome do departamento e gerente.
+
+Sendo assim, temos também as entidades colaboradores e departamentos.
+
+Representação visual das entidades
+Agora que já identificamos todas as nossas entidades, vamos passá-las para a sua representação no Visual Paradigm.
+
+No menu lateral esquerdo do Visual Paradigm, temos diversos tipos de representações de relação entre entidades para escolher. A entidade em si será representada por um retângulo.
+
+Então, vamos clicar no ícone de retângulo, na segunda linha e segunda coluna de opções. Ele aparecerá na tela em branco à direita. Dentro desse retângulo, o nome "Entity" vem escrito por padrão. Vamos renomear para Clientes.
+
+Vamos fazer o mesmo procedimento para representar todas as nossas entidades: Clientes, Dados bancários, Score de crédito, Empréstimos, Pagamentos, Colabores e Departamentos.
+
+Dica: para agilizar o processo de representação das entidades, podemos copiar e colar os retângulos com o atalho "Ctrl + C > Ctrl + V" e renomeá-los.
+
+Uma observação: coletamos a informação de que Dados bancários é uma entidade pelas respostas da nossa entrevista. Mas, se observarmos, as informações armazenadas nessa entidade são sempre em relação à conta: tipo da conta, saldo da conta, número da conta e data de abertura da conta. Então, em vez de Dados bancários, podemos representar essa entidade como Conta.
+
+É sempre interessante fazer essa adequação do nome da entidade em relação aos dados que ela carrega e o que ela realmente representa.
+
+Com isso, teremos todas as nossas sete entidades representadas:
+
+Sete retângulos com bordas finas, contendo palavras representativas de categorias ou seções, distribuídos em duas linhas de quatro e três. Da esquerda para a direita, na linha superior, estão os retângulos com as palavras 'Clientes', 'Conta', 'score de crédito' e 'Empréstimo'. Na linha inferior, encontram-se os retângulos com as palavras 'Pagamentos', 'Colaboradores' e 'Departamento'. As palavras estão em letras pretas e centralizadas dentro dos retângulos, num fundo branco.
+Próximos passos
+As nossas entidades são classificadas em dois tipos: em entidades fortes e entidades fracas. Vamos conhecer um pouco mais sobre esses dois tipos de entidade e como representá-las dentro do nosso modelo no próximo vídeo.
+
+Vamos lá!
